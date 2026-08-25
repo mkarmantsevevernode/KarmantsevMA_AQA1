@@ -3,11 +3,15 @@ using System.Collections.Generic;
 using System.Text;
 using System.Text.Json.Serialization;
 
-namespace KarmantsevMA_AQA1.DTO
+namespace KarmantsevMA_AQA1.DTO.FirstTestDTO
 {
-    internal class CreateUserRequestDTO
+    public class CreateUserRequestDTO
     {
+        [JsonPropertyName("name")]
         public string Name { get; set; }
+
+        [JsonPropertyName("job")]
         public string Job { get; set; }
+
     }
 }

@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Text.Json.Serialization;
+
+namespace KarmantsevMA_AQA1.DTO.OrderDataDTO
+{
+    public record OrderDTO
+    (
+    [property: JsonPropertyName("orderId")]
+    string OrderId,
+    [property: JsonPropertyName("createdAt")]
+    string CreatedAt,
+    [property: JsonPropertyName("customer")]
+    CustomerDTO Customer,
+    [property: JsonPropertyName("items")]
+    List<ItemDTO> Items,
+    [property: JsonPropertyName("payment")]
+    PaymentDTO Payment,
+    [property: JsonPropertyName("delivery")]
+    DeliveryDTO Delivery,
+    [property: JsonPropertyName("summary")]
+    SummaryDTO Summary
+        );
+}
